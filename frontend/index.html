@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase | Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">ShopEase</a>
+      <nav class="site-nav">
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="login.html" id="auth-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <h1>Shop with confidence.</h1>
+        <p>Browse trending products, manage your cart, and place orders with a streamlined checkout experience.</p>
+        <a class="btn-primary" href="products.html">Browse Products</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Shopping" />
+    </section>
+
+    <section class="featured-section">
+      <div class="section-heading">
+        <h2>Featured Products</h2>
+      </div>
+      <div id="featured-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">ShopEase • Full-stack e-commerce powered by Node.js, Express, MongoDB, and vanilla JavaScript.</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

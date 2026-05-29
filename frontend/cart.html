@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | ShopEase</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">ShopEase</a>
+      <nav class="site-nav">
+        <a href="products.html">Products</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="login.html" id="auth-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="cart-layout">
+      <h1>Shopping Cart</h1>
+      <div id="cart-grid" class="cart-grid"></div>
+      <div class="cart-summary">
+        <span id="cart-total">Total: $0.00</span>
+        <button id="checkout-button" class="btn-primary">Place Order</button>
+      </div>
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

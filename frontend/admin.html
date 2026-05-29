@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | ShopEase</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">ShopEase</a>
+      <nav class="site-nav">
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="login.html" id="auth-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content admin-page">
+    <section class="admin-layout">
+      <div class="admin-control">
+        <h1>Admin Panel</h1>
+        <form id="product-form" class="admin-form">
+          <label>Title</label>
+          <input id="title" required />
+          <label>Description</label>
+          <textarea id="description" rows="3" required></textarea>
+          <label>Category</label>
+          <input id="category" required />
+          <label>Price</label>
+          <input id="price" type="number" min="0" step="0.01" required />
+          <label>Stock</label>
+          <input id="stock" type="number" min="0" value="10" required />
+          <label>Image URL</label>
+          <input id="image" placeholder="Optional image URL" />
+          <button class="btn-primary">Create Product</button>
+        </form>
+      </div>
+      <div class="admin-control">
+        <h2>Active Products</h2>
+        <div id="admin-products" class="product-grid"></div>
+      </div>
+      <div class="admin-control">
+        <h2>Orders</h2>
+        <div id="admin-orders" class="orders-list"></div>
+      </div>
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

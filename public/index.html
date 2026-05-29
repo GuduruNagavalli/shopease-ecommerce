@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase | Modern E-Commerce</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <p>Loading the premium shop experience…</p>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">ShopEase</a>
+      <nav class="site-nav">
+        <a href="/">Products</a>
+        <a href="/wishlist.html">Wishlist <span id="wishlist-count" class="badge">0</span></a>
+        <a href="/cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+        <a href="/orders.html">Orders</a>
+        <a href="/admin.html">Admin</a>
+        <a href="/login.html" id="auth-link">Login</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle">🌙</button>
+      <div class="header-controls">
+        <input id="top-search-input" class="top-search" type="search" placeholder="Search products..." aria-label="Search products" />
+        <select id="top-category-select" class="top-category">
+          <option value="">All (Category)</option>
+          <option value="Smartphones">Smartphones</option>
+          <option value="Shoes">Shoes</option>
+          <option value="Watches">Watches</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero premium-hero compact-hero">
+      <div class="hero-copy reveal-item">
+        <span class="eyebrow">ShopEase Premium</span>
+        <h1>Experience the future of shopping with 3D product discovery.</h1>
+        <p>Discover curated products in a premium shopping environment with smooth motion, glassmorphism, and animated interactions.</p>
+        <div class="hero-actions">
+          <a href="#product-grid" class="btn-primary">Browse products</a>
+          <a href="/checkout.html" class="btn-secondary">Go to checkout</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal-item">
+        <div class="hero-canvas-wrap">
+          <canvas id="hero-canvas"></canvas>
+          <div class="hero-overlay-panel">
+            <div class="hero-panel-card reveal-item">
+              <span>Featured</span>
+              <strong>iPhone 15 Pro</strong>
+              <p>Luxury performance, impeccable design, and smarter photography.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section reveal-item">
+      <div class="filters-bar reveal-item">
+        <div class="search-field">
+          <input id="search-input" type="search" placeholder="Search by name, category or keyword..." />
+        </div>
+        <div class="select-field">
+          <select id="category-select">
+            <option value="">All Categories</option>
+          </select>
+        </div>
+        <div id="product-count" class="product-count">Loading products...</div>
+      </div>
+
+      <p id="message" class="message"></p>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">ShopEase is built with Node.js, Express, MongoDB, and clean frontend JavaScript.</div>
+  </footer>
+
+  <script src="/js/theme.js"></script>
+  <script src="https://unpkg.com/three@0.162.0/build/three.min.js"></script>
+  <script src="/js/hero3d.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
